@@ -1,0 +1,4 @@
+interface:
+  display_name: "Porcupine Analytics"
+  short_description: "Review tracking, verify events and query Porcupine"
+  default_prompt: "Use $porcupine-analytics to review tracking locally and propose one useful event before making changes."
